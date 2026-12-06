@@ -14,13 +14,13 @@
     "db:init-demo": "pnpm db:migrate && pnpm db:seed-demo"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.5",
+    "@hono/node-server": "^2.1.11",
     "@hono/zod-validator": "^0.9.1",
     "@noble/hashes": "^2.4.0",
     "aws4fetch": "^1.0.20",
     "bcryptjs": "^3.0.3",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.13",
+    "hono": "^4.13.20",
     "nodemailer": "^10.2.1",
     "otpauth": "^9.5.2",
     "pg": "^8.23.1",
